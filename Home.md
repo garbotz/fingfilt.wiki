@@ -2,6 +2,7 @@ Welcome to the fingfilt wiki!
 
 **Plans:**
 - Generation of keys (in non-words) that match pattern if requested.
+- Secondary selection dictionaries (ie dictionaries made only from prefixes, suffixes, syllables etc) for quasi-word creation.
 - Multiple keyboard layout support (Dvorak, ISO, non-English, etc).
 - Inclusion of non-alphabetic keys.
 
